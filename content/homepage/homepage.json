@@ -2,7 +2,7 @@
   "heroImages": [
     {
       "image": "/img/homepage/hero3.jpg",
-      "title": "Create Your Own Kodecrafts Website",
+      "title": "Kodecrafts Website",
       "text": "We are a construction and architecture environmentally friendly company",
       "button": {
         "label": "Start Consulting",
@@ -47,8 +47,8 @@
     "items": [
       {
         "icon": {
-          "light": "/images/icon-1.svg",
-          "dark": "/images/1-icon.png",
+          "light": "/img/images/icon-1.svg",
+          "dark": "/img/images/1-icon.png",
           "alt": "icon"
         },
         "title": "Core Planning",
@@ -57,8 +57,8 @@
       },
       {
         "icon": {
-          "light": "/images/icon-2.svg",
-          "dark": "/images/2-icon.png",
+          "light": "/img/images/icon-2.svg",
+          "dark": "/img/images/2-icon.png",
           "alt": "icon"
         },
         "title": "Traditional Designs",
@@ -67,8 +67,8 @@
       },
       {
         "icon": {
-          "light": "/images/icon-3.svg",
-          "dark": "/images/3-icon.png",
+          "light": "/img/images/icon-3.svg",
+          "dark": "/img/images/3-icon.png",
           "alt": "icon"
         },
         "title": "Quality Materials",
